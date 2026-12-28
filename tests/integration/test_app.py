@@ -4,7 +4,7 @@ import pytest
 from streamlit.testing.v1 import AppTest
 from streamlit.util import calc_hash
 
-APP = str(Path(__file__).parent.parent / "app.py")
+APP = str(Path(__file__).resolve().parents[2] / "app.py")
 
 
 def open_page(name=""):
@@ -14,17 +14,21 @@ def open_page(name=""):
     return app.run()
 
 
-@pytest.mark.parametrize("name, title", [
-    ("", "Overview"),
-    ("top_results", "Top pages and keywords"),
-    ("ctr_drops", "CTR drops"),
-    ("keyword_groups", "Keyword groups"),
-    ("data_quality", "Data cleaning report"),
-])
+@pytest.mark.parametrize(
+    "name, title",
+    [
+        ("", "Overview"),
+        ("top_results", "Top pages and keywords"),
+        ("ctr_drops", "CTR drops"),
+        ("keyword_groups", "Keyword groups"),
+        ("data_quality", "Data cleaning report"),
+    ],
+)
 def test_every_page_opens(name, title):
     app = open_page(name)
     assert not app.exception and not app.error and not app.warning
     assert app.title[0].value == title
+    assert not any("DashboardData" in s.value for s in app.subheader)
 
 
 def test_metric_tiles_turn_charts_on_and_off():

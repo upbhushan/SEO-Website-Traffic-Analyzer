@@ -15,5 +15,9 @@ backgroundColor = "#f0f4f9"
 [client]
 toolbarMode = "minimal"
 
+[server]
+# Largest upload, in MB
+maxUploadSize = 20
+
 [browser]
 gatherUsageStats = false
