@@ -15,3 +15,9 @@ GitHub page and include the steps to reproduce it. Fixes are made on the `main` 
 - Never commit real Search Console exports. Everything in `sample_data/` is made up.
 
 Dependencies are locked with hashes, updated by Dependabot and scanned by `pip-audit` in CI.
+
+### Accepted advisories
+
+| Advisory | Why it is accepted | Remove when |
+|---|---|---|
+| [GHSA-rr9w-vmjp-9cg9](https://github.com/advisories/GHSA-rr9w-vmjp-9cg9) (Pillow, moderate) | No fixed release exists yet (checked 28 December 2026). It needs `ImageMath` to run on a crafted image. This app accepts only CSV and ZIP files, and neither it nor Streamlit uses `ImageMath`. | A fixed Pillow version is released |
