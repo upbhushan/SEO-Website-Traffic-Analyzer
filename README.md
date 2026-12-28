@@ -40,11 +40,12 @@ The previous period is optional, but CTR drops need it.
   (case, extra spaces) are merged.
 - After merging, CTR is recalculated from the totals and position is weighted by impressions.
 
-The **Data cleaning report** at the bottom of the dashboard counts each change.
+The **Data cleaning report** page counts each change.
 
 ## Files
 
-- `app.py`: dashboard
+- `app.py`: dashboard pages
+- `logo.svg`, `style.css`: look and feel (layout inspired by Google Search Console; not a Google product)
 - `seo_data.py`: loading, cleaning and analysis. Edit `KEYWORD_GROUPS` here to change the groups;
   a keyword goes into the first group that matches.
 - `make_sample_data.py`: recreates `sample_data/`

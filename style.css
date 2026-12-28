@@ -1,0 +1,35 @@
+/* White cards on a tinted page */
+[class*="st-key-card_"] {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 20px 24px;
+}
+.stApp, [data-testid="stHeader"] { background: #f0f4f9; }
+.block-container { padding-top: 4.5rem; max-width: 1320px; }
+h1 { font-size: 1.75rem !important; font-weight: 400 !important; padding: 0 0 .75rem !important; }
+h3 { font-size: 1.05rem !important; font-weight: 500 !important; padding: 0 0 .5rem !important; }
+
+/* Left navigation: pill highlight on the open page */
+[data-testid="stSidebarNavLink"] { border-radius: 999px; padding: 8px 16px; }
+[data-testid="stSidebarNavLink"][aria-current="page"] { background: #d3e3fd; }
+
+/* Date chips */
+.chip { display: inline-block; border: 1px solid #c4c7c5; border-radius: 8px; padding: 4px 12px;
+        margin: 0 8px 4px 0; font-size: .85rem; background: #ffffff; color: #444746; }
+.chip.sample { background: #fef7e0; border-color: #f5d98b; color: #5c4300; }
+
+/* Metric tiles: coloured when their chart is on */
+[class*="st-key-tile_"] { border-radius: 12px; padding: 14px 18px; background: #ffffff;
+                          border: 1px solid #dde3ea; gap: .25rem; }
+[class*="st-key-tile_"][class*="_on"] { border-color: transparent; }
+[class*="st-key-tile_"][class*="_on"] * { color: #ffffff !important; }
+.st-key-tile_clicks_on { background: #1967d2; }
+.st-key-tile_impressions_on { background: #5e35b1; }
+.st-key-tile_ctr_on { background: #00796b; }
+.st-key-tile_position_on { background: #b3500a; }
+.tile-value { font-size: 2rem; line-height: 1.2; }
+.tile-delta { font-size: .8rem; color: #5f6368; }
+
+/* Insight cards */
+[class*="st-key-insight_"] { background: #ffffff; border-radius: 16px; padding: 16px 20px;
+                             overflow-wrap: anywhere; }

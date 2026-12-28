@@ -1,6 +1,19 @@
 [theme]
 base = "light"
-primaryColor = "#257de0"
+primaryColor = "#1967d2"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f0f4f9"
+textColor = "#1f1f1f"
+borderColor = "#dde3ea"
+linkColor = "#1967d2"
+font = "Roboto, 'Segoe UI', system-ui, sans-serif"
+baseRadius = "10px"
+
+[theme.sidebar]
+backgroundColor = "#f0f4f9"
+
+[client]
+toolbarMode = "minimal"
 
 [browser]
 gatherUsageStats = false
